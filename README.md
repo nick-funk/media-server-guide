@@ -8,7 +8,7 @@ Here is what each of those do, together they make for a very comfortable downloa
 
 - Plex
   - This is the "Netflix library" of your media service.
-  - Searches all your downloaded files and provides an app/web experience that lets you easily find/watch/track your favourite show.
+  - Searches all your downloaded files and provides an app/web experience that lets you easily search, find, watch, or track your favourite TV shows and movies.
 - Sonarr
   - This is a service that lets you easily search for TV shows so that they will automatically download onto your server so Plex can find them
   - Keeps track of what you've previously downloaded with easy search functionality
