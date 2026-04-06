@@ -19,7 +19,7 @@ Here is what each of those do, together they make for a very comfortable downloa
   - This is "newsnet" downloader that both Sonarr and Radarr tell to download files from the "news network" onto your server
   - After they're downloaded, they're moved into the TV shows or Movies folder on your Plex server so you can watch them
 
-Note: "service" in this context does not mean a subscription service to something like Netflix or Amazon Prime, you are literally hosting this "service" on your server machine in all of the above cases. Everything you are doing here is run locally, on your own computers, by you, for you.
+Note: "service" in this context does not mean a subscription service to something like Netflix or Amazon Prime. You will be literally hosting this "service" on a computer you own (the "server") in all of the above cases. Everything you are doing here is run locally, on your own devices, by you, for you.
 
 ## What you will need
 
