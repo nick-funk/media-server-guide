@@ -1,0 +1,8 @@
+plex/
+radarr/
+shows/
+sonarr/
+nzbget/
+
+.DS_Store
+[Tt]humbnails.db
